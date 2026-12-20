@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="dark" />
+    <title>OpenTabs Privacy Policy</title>
+    <style>
+      body { margin: 0; background: #171923; color: #f2f2f7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+      main { max-width: 680px; margin: 0 auto; padding: 32px 20px 56px; }
+      h1 { color: #8b93ff; font-size: 2rem; margin: 0 0 4px; }
+      h2 { color: #8b93ff; font-size: 1.15rem; margin: 28px 0 6px; }
+      p, li { color: #d7d8e0; }
+      a { color: #8b93ff; }
+      .date { color: #b7b8c4; margin-top: 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>OpenTabs Privacy Policy</h1>
+      <p class="date">Effective Date: December 20, 2026</p>
+      <p>OpenTabs is an iOS and iPadOS app for parking screenshots, links, and notes into lists, made by Brian Gray (<a href="mailto:Grayfamilycollectibles@gmail.com">Grayfamilycollectibles@gmail.com</a>).</p>
+      <p><strong>The short version: OpenTabs stores your lists on your device. Optional AI Auto-Filing sends extracted screenshot text and, if enabled, a compressed thumbnail to OpenTabs’ backend for categorization. That payload is never stored. OpenTabs has no account, no ads, and no third-party tracking. Purchases are handled by Apple.</strong></p>
+
+      <h2>What stays on your device</h2>
+      <p>To make the app work, OpenTabs saves the following in a private on-device App Group container shared by the app and the Share Extension:</p>
+      <ul>
+        <li>your lists, titles, notes, summaries, and detected screenshot text</li>
+        <li>screenshots and photos you import or share into OpenTabs</li>
+        <li>reminder times, shopping-list checkmarks, and completion state</li>
+        <li>settings such as AI Auto-Filing, the free AI sort count, and whether Pro is unlocked</li>
+        <li>a random device identifier used only to rate-limit AI filing requests</li>
+      </ul>
+      <p>This information is not uploaded to OpenTabs except as described under AI Auto-Filing. Deleting the app removes the on-device copy.</p>
+
+      <h2>Photos and the Share Sheet</h2>
+      <p>OpenTabs accesses photos only when you choose Import Screenshot / Photo or share an image into OpenTabs. Images are processed on device for OCR titles and filing. They stay in the App Group container unless AI Auto-Filing is on and a compressed thumbnail is included with a categorization request.</p>
+
+      <h2>AI Auto-Filing</h2>
+      <p>AI Auto-Filing is optional and can be turned off in Settings. When it is on, OpenTabs sends:</p>
+      <ul>
+        <li>extracted screenshot or shared text</li>
+        <li>the names and identifiers of your current folders</li>
+        <li>the app version and a random device identifier</li>
+        <li>a compressed thumbnail when the image option is enabled or on-device text is too sparse to classify</li>
+      </ul>
+      <p>The request goes to OpenTabs’ Cloudflare Worker at <code>https://opentabs-api.brian-gray89.workers.dev</code> so the capture can be titled, summarized, and filed. The Worker does not store screenshots or OCR text. If the network is unavailable, AI Auto-Filing is off, or the free AI quota is used up, OpenTabs files the capture on device instead.</p>
+
+      <h2>Calendar and reminders</h2>
+      <p>If you confirm a detected date, OpenTabs can add that event to Apple Calendar. Calendar access is used only for events you approve. If you set a reminder, OpenTabs schedules a local notification on your device. No push-notification server is used.</p>
+
+      <h2>Analytics, tracking, and ads</h2>
+      <p>OpenTabs uses no analytics, no advertising, and no third-party tracking SDKs. StoreKit, EventKit, Vision, PhotosUI, and UserNotifications are Apple frameworks.</p>
+
+      <h2>In-app purchases and subscriptions</h2>
+      <p>OpenTabs Pro is offered as an auto-renewing monthly or yearly subscription through Apple In-App Purchase. A legacy one-time Pro purchase remains valid for existing owners. Apple processes payment. OpenTabs does not receive your card number or billing address. Restore Purchases asks Apple which purchases belong to the Apple ID signed in on the device.</p>
+
+      <h2>Children’s privacy</h2>
+      <p>OpenTabs does not knowingly collect personal information from children. The app has no OpenTabs account.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, the updated version will be posted here with a new effective date.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy can be sent to: <a href="mailto:Grayfamilycollectibles@gmail.com">Grayfamilycollectibles@gmail.com</a></p>
+      <p><a href="index.html">Back to OpenTabs Support &amp; Privacy</a></p>
+    </main>
+  </body>
+</html>
