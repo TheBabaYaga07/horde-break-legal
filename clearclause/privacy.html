@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClearClause Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">ClearClause</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective December 20, 2026 · Version 2026.12.20</p>
+      <nav>
+        <a href="terms.html">Terms</a> ·
+        <a href="privacy.html">Privacy</a> ·
+        <a href="disclaimer.html">Disclaimer</a> ·
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <p>
+      This Privacy Policy explains how ClearClause (“the app,” “we,” “us”), developed by Brian Gray, handles
+      information when you scan leases, contracts, medical bills, quotes, and similar documents. Questions
+      can be sent to <a href="mailto:Support@nudgeclose.com">Support@nudgeclose.com</a>.
+    </p>
+
+    <div class="banner">
+      Images and PDFs stay on your device. Only extracted text is sent for AI analysis, and on-device
+      PII redaction is on by default. The analysis server is designed not to log or store document text
+      or results.
+    </div>
+
+    <h2>1. On-device OCR</h2>
+    <p>
+      When you scan with the camera, pick photos, import a PDF, or share a file into the app, optical
+      character recognition runs on your iPhone or iPad using Apple Vision and PDFKit. Original images
+      and PDF files are not uploaded to our servers for analysis.
+    </p>
+
+    <h2>2. On-device PII redaction</h2>
+    <p>
+      Before text leaves the device, the app can automatically mask Social Security numbers, payment card
+      and account-like numbers, dates of birth, phone numbers, email addresses, and common medical record,
+      policy, or member IDs. Redaction is on by default. You can turn it off on the review screen before
+      analysis. Redaction is a best-effort filter and can miss unusual formats, so review the preview
+      before you tap Analyze.
+    </p>
+
+    <h2>3. Transient third-party AI processing</h2>
+    <p>
+      When you tap Analyze on a document, the app sends the extracted (and usually redacted) text,
+      a document-type label, the app version, and a random device identifier to our Cloudflare Worker.
+      The Worker forwards the text to a third-party AI provider (OpenAI)
+      to generate a structured reading aid. This processing is transient. We configure the product for a
+      zero-retention / no-training posture: the Worker must not log or persist document text or analysis
+      results, and provider API usage is intended for inference only, not for training the provider’s models.
+      Provider handling is also subject to that provider’s API terms.
+    </p>
+
+    <h2>4. Zero server storage of documents</h2>
+    <p>
+      We do not operate a document locker. The Worker is not designed to store scans, extracted text,
+      or analysis output. Saved history lives only on your device.
+    </p>
+
+    <h2>5. Local-only history</h2>
+    <p>
+      Analyzed documents, extracted text, and summaries are saved in the app’s local storage on your device
+      so you can reopen them later. They are not synced to a ClearClause account, because the app does not
+      require an account.
+    </p>
+
+    <h2>6. Device identifier and rate limiting</h2>
+    <p>
+      The app creates a random identifier stored on device and sends it with analysis requests so the
+      Worker can apply per-device rate limits. This identifier is not your name, Apple ID, or advertising ID.
+    </p>
+
+    <h2>7. Purchases</h2>
+    <p>
+      Subscriptions and check packs are processed by Apple through StoreKit. We do not receive your full
+      payment card number. Apple’s privacy policy governs App Store purchase data.
+    </p>
+
+    <h2>8. Camera, photos, and files</h2>
+    <p>
+      The app asks for camera access to scan pages, photo-library access to import images, and file access
+      to import PDFs. The Share Extension can receive PDFs and images you choose to share from Mail,
+      Messages, Safari, or Files. Shared files are copied into an App Group container on device so the
+      main app can open them.
+    </p>
+
+    <h2>9. Deleting your data</h2>
+    <p>
+      Tap the trash button on any document under Recent documents (or long-press it and choose Delete) to
+      remove that document. Use Settings → Delete All Local Data to remove all saved documents, analyses,
+      and related local history from the device. Uninstalling the app also removes local app data, subject to iOS backup behavior
+      if you use iCloud or computer backups.
+    </p>
+
+    <h2>10. Children</h2>
+    <p>
+      ClearClause is not directed to children under 13, and we do not knowingly collect personal
+      information from children.
+    </p>
+
+    <h2>11. Changes</h2>
+    <p>
+      If this policy changes in a material way, the in-app legal version will change and you will be asked
+      to review and accept the updated documents before analyzing another document.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      Privacy questions: <a href="mailto:Support@nudgeclose.com">Support@nudgeclose.com</a>.
+    </p>
+  </main>
+</body>
+</html>
